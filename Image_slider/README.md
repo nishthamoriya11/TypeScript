@@ -36,6 +36,11 @@ This project displays a collection of recommended books with their cover images,
 - Functions and conditional statements
 - Using `setInterval()` and `clearInterval()` for automatic slide control
 
+
+  ## Output
+  https://drive.google.com/file/d/1hZJZpj3aphSCGuqVM1ciyU0sCtjZbhTp/view?usp=sharing
+
+
 ## Technologies Used
 
 - **HTML** — For creating the structure of the slider.
